@@ -8,6 +8,8 @@ import tensorflow as tf
 
 import model, sample, encoder
 
+import utils.transport
+import utils.session
 def sample_model(
     model_name='124M',
     seed=None,
